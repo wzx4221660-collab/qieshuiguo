@@ -150,11 +150,11 @@ button.credit:hover{background:transparent;color:white}
 #closeCreator{position:absolute;right:.9em;top:.9em;font-size:1em;width:2.4em;height:2.4em;z-index:1}
 #profileCode{display:flex;flex-direction:column;gap:.9em;flex:none}
 #profileCode:hover{background:transparent}
-#profileCode span{display:block;position:relative;width:min(42vh,31vw,15em);aspect-ratio:1;border-radius:50%;overflow:hidden;box-shadow:0 0 0 .2em #ffffff20}
-#profileCode img{position:absolute;width:145%;height:auto;left:-22.5%;top:-27.3%;pointer-events:none}
+#profileCode span{display:block;position:relative;width:min(34vh,25vw,12em);aspect-ratio:1;border-radius:1.2em;overflow:hidden;box-shadow:0 0 0 .2em #ffffff20}
+#profileCode img{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;pointer-events:none}
 #profileCode small{color:#c1d0ce;font-weight:500;letter-spacing:.08em}
 #creator.large{padding:1.65em 4.1em}
-#creator.large #profileCode span{width:min(73vh,73vw)}
+#creator.large #profileCode span{width:min(58vh,58vw)}
 #creator.large .profileInfo{display:none}
 .profileInfo{text-align:left;position:relative}
 .profileLabel{display:flex;align-items:center;gap:.5em;color:var(--acid);font-weight:740;letter-spacing:.06em}
@@ -167,7 +167,7 @@ button.credit:hover{background:transparent;color:white}
 @media(max-aspect-ratio:6/5){
  #creator[open]{flex-direction:column;gap:1.5em;font-size:clamp(12px,min(3.7vw,2.15vh),34px);padding:2.3em 1.7em 2.9em}
  #creator.large[open]{padding:4.1em 1.6em 1.6em}
- #profileCode span{width:min(52vw,31vh)}
+ #profileCode span{width:min(46vw,26vh)}
  .profileInfo{width:100%;text-align:center}.profileLabel{justify-content:center}
  #copyStatus{right:0}
 }
